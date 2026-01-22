@@ -2,7 +2,7 @@ Use the following template to create your pull request
 
 ## Description
 
-Describe the changes that where made in this pull request. When possible start with a user story - short, simple descriptions of a feature told from the perspective of the person who desires the new capability. Be sure to also include the following information:
+Describe the changes that were made in this pull request. When possible start with a user story - short, simple descriptions of a feature told from the perspective of the person who desires the new capability. Be sure to also include the following information:
 
 1. Motivation for change
 2. What was changed
